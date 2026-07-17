@@ -1,0 +1,7 @@
+{
+  "name": "consertelec",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
